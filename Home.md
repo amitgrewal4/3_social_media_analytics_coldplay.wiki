@@ -1,0 +1,13 @@
+Welcome to the 3_social_media_analytics_coldplay wiki!
+![Dashboard1_Comments_count_month_videoID](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/886115af-fbce-46d6-a328-2802a0ba662b)
+![Dashboard2_Collaborated_artists](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/742f82b7-61da-4d98-82a1-de528b7de27b)
+![Dashboard3_Artist_Popularity_vs_Followers](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/5ca4c44a-2c94-4054-a599-33a4ccc57b6b)
+![Dashboard4 2_Top_6_Topics](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/67aae544-b6fe-481d-8853-7593ddb78211)
+![Dashboard4 3_Happiness in coldplay albums](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/30714310-01ba-48fa-9a09-9f9a682180ff)
+![Dashboard4_Artist_Popularity_vs_Followers](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/97fa0b1c-b941-47f8-b520-2f387cab7162)
+![Dashboard5_word_frequency_youtube_comments](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/6d335ba6-86d1-48b2-9461-6f1e02287c6c)
+![Dashboard6_Bigrams_youtube_comments](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/4d17bd5f-d19c-4273-a9ad-8eeff3dc5590)
+![Dashboard7_Centralities](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/dd142b50-177f-44df-bfe0-b564402aa685)
+![Dashboard8_Youtube_Semantic](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/7098bd88-ba19-4063-869a-d3c82f9e9c99)
+![Network Graph_Spotify](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/6a0c3c02-54a2-4071-b740-63d25a3f1400)
+![Network Graph_Youtube](https://github.com/amitgrewal4/3_social_media_analytics_coldplay/assets/140138833/ef8b20b6-8f01-47bf-a8bb-a7dcd6382d41)
